@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>헤드룸 개인정보처리방침</title>
+<title>Headroom 개인정보처리방침</title>
 <style>
   :root { --bg:#0E0F11; --fg:#E8EAED; --muted:#9AA0A6; --accent:#D97757; --line:#26292E; }
   @media (prefers-color-scheme: light) { :root { --bg:#FFFFFF; --fg:#1F2328; --muted:#59636E; --accent:#B4552F; --line:#D1D9E0; } }
@@ -18,36 +18,37 @@
 </head>
 <body>
 <main>
-<h1>헤드룸 개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 11월 30일</p>
+<h1>Headroom 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 7일 (처음 게시 2026년 11월 30일)</p>
 
 <div class="summary">
-  <strong>요약:</strong> 헤드룸은 사용자가 직접 로그인한 AI 서비스 계정의 사용량을 휴대폰과 갤럭시 워치에 보여 주는 앱입니다. 로그인 정보와 사용량은 휴대폰 안에만 저장하며, 개발자에게 보내거나 다른 곳과 공유하지 않습니다. 광고·분석·추적 도구를 쓰지 않습니다.
+  <strong>요약:</strong> Headroom(헤드룸)은 사용자가 직접 로그인한 AI 서비스 계정의 사용량을 휴대폰과 갤럭시 워치에 보여 주는 앱입니다. 로그인 정보와 사용량은 휴대폰 안에만 저장하며, 개발자에게 보내거나 다른 곳과 공유하지 않습니다. 광고·분석·추적 도구를 쓰지 않습니다.
 </div>
 
 <h2>1. 하는 일</h2>
-<p>헤드룸(com.muyaho.headroom)은 사용자가 로그인한 claude.ai 계정(최대 두 개)의 사용 한도(5시간·7일 등)를 알림, 앱 화면, 갤럭시 워치 타일에 보여 줍니다. 참고용으로 BTC 시세와 주가 지수, 시장 판단 요약도 함께 보여 줍니다.</p>
+<p>Headroom(com.muyaho.headroom)은 사용자가 로그인한 claude.ai 계정(최대 두 개)의 사용 한도(5시간·7일 등)를 알림, 앱 화면, 갤럭시 워치 타일에 보여 줍니다. 참고용으로 BTC 등 코인 시세와 주가 지수, 시장 판단 요약도 함께 보여 주고, 사용자가 프로젝트별 메모와 보낼 글을 적어 둘 수 있습니다.</p>
 
 <h2>2. 처리하는 정보</h2>
 <ul>
   <li><strong>로그인 쿠키:</strong> 사용자가 앱 안의 로그인 화면(WebView)에서 claude.ai에 직접 로그인하면, 그 서비스가 발급한 로그인 쿠키가 휴대폰의 WebView 저장소에 남습니다. 앱은 이 쿠키로 해당 계정의 사용량만 조회합니다. 비밀번호는 앱이 받거나 저장하지 않습니다.</li>
   <li><strong>사용량과 계정 이름:</strong> 조회한 사용량 수치와 계정 이름(조직 이름의 앞부분)을 화면 표시를 위해 휴대폰 안에만 저장합니다.</li>
   <li><strong>시세 정보:</strong> 공개된 시세·지수 값을 받아 휴대폰 안에 저장합니다. 이 요청에는 개인정보가 들어가지 않습니다.</li>
-  <li>연락처, 위치, 메시지, 사진, 기기 식별자 등 그 밖의 정보는 다루지 않습니다.</li>
+  <li><strong>메모와 첨부 이미지:</strong> 사용자가 프로젝트 메모·보낼 글에 직접 적은 글과, 사진 선택기나 붙여넣기로 직접 고른 이미지를 휴대폰 안에만 저장합니다. 사진 보관함 전체에 접근하는 권한은 쓰지 않습니다. 사용자가 '보내기'를 누르면 고른 앱으로 그 글과 이미지를 넘기며, 이것은 사용자가 직접 하는 공유입니다.</li>
+  <li>연락처, 위치, 메시지, 기기 식별자 등 그 밖의 정보는 다루지 않습니다.</li>
 </ul>
 
 <h2>3. 접속하는 곳</h2>
 <ul>
   <li><strong>claude.ai</strong>: 사용자가 로그인한 계정의 사용량 조회(사용자의 로그인 쿠키로, 그 서비스에 직접).</li>
-  <li><strong>Binance 공개 시세 API</strong>(fapi.binance.com): BTC 시세. 개인정보 없음.</li>
+  <li><strong>Binance 공개 시세 API</strong>(fapi.binance.com, api.binance.com): 코인 시세. 개인정보 없음.</li>
   <li><strong>네이버 금융 공개 시세</strong>(polling.finance.naver.com): 주가 지수. 개인정보 없음.</li>
-  <li><strong>GitHub</strong>(gist.githubusercontent.com): 개발자가 공개해 둔 시장 판단 요약 파일. 개인정보 없음.</li>
+  <li><strong>GitHub</strong>(gist.githubusercontent.com): 개발자가 올려 둔 시장 판단 요약 파일과 프로젝트별 토큰 사용 요약 파일을 읽기만 합니다. 앱이 보내는 정보는 없습니다.</li>
   <li><strong>갤럭시 워치</strong>: 휴대폰과 연결된 사용자 본인의 워치로 표시용 값(사용량·시세)을 Google Play 서비스의 Wear 데이터 통신으로 보냅니다. 로그인 쿠키는 워치로 보내지 않습니다.</li>
 </ul>
 <p>개발자가 운영하는 서버는 없으며, 위 어디로도 개발자에게 정보가 전달되지 않습니다.</p>
 
 <h2>4. 보관과 삭제</h2>
-<p>모든 정보는 앱 안에만 있습니다. 앱의 로그아웃 버튼을 누르면 해당 계정의 로그인 쿠키와 사용량이 지워지고, 앱을 삭제하면 모든 정보가 함께 지워집니다.</p>
+<p>모든 정보는 앱 안에만 있습니다. 앱의 로그아웃 버튼을 누르면 해당 계정의 로그인 쿠키와 사용량이 지워지고, 메모와 첨부 이미지는 앱에서 지울 수 있으며, 앱을 삭제하면 모든 정보가 함께 지워집니다.</p>
 
 <h2>5. 아동</h2>
 <p>이 앱은 아동을 대상으로 하지 않으며 아동의 정보를 수집하지 않습니다.</p>
@@ -56,7 +57,7 @@
 <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 게시합니다. 문의는 Google Play 스토어의 앱 페이지에 적힌 개발자 이메일로 해 주세요.</p>
 
 <h2>English summary</h2>
-<p>Headroom shows the usage limits of AI service accounts that the user signs into inside the app. The sign-in cookie, usage figures and account name stay on the device only and are never sent to the developer or shared. Public price data (BTC, stock indexes) is fetched without personal data. Values for display are sent to the user's own paired Wear OS watch. No ads, analytics or tracking. Signing out or uninstalling deletes the data.</p>
+<p>Headroom shows the usage limits of AI service accounts that the user signs into inside the app. The sign-in cookie, usage figures and account name stay on the device only and are never sent to the developer or shared. Public price data (coins, stock indexes) and summary files are only downloaded, without personal data. Notes and images the user adds stay on the device and leave it only when the user shares them. Values for display are sent to the user's own paired Wear OS watch. No ads, analytics or tracking. Signing out or uninstalling deletes the data.</p>
 </main>
 </body>
 </html>
